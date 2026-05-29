@@ -9,6 +9,10 @@ and speaks the translation aloud through a chosen audio output. For example,
 with `source = en` and `target = nb`, typing `hello␣` says *"hei"* in
 Norwegian.
 
+## Contributing
+
+If you have any feature requests or wanna contribute yourself, raise an issue or dm me @ discord; finallyachurger.
+
 ## How it works
 
 1. **Global key capture** (`keyboard.go`) — reads the kernel's evdev devices
